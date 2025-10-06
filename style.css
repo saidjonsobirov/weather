@@ -1,7 +1,7 @@
 
 body{
     text-align: center;
-    background: url(/decktop\ wallper.jpg);
+    background: url('/decktop\ wallper.jpg');
     background-repeat: no-repeat;
     background-size: 100%;
     margin: 0;
@@ -11,7 +11,7 @@ input{
     border-radius: 10px;
 }
 
-.card{
+#card{
     background-color: blue;
     width: 500px;
 height: 300px;
@@ -19,7 +19,10 @@ margin-left:700px;
 border-radius: 20px;
 }
 
-
+#cityname{
+  font-size: 20px;
+  border-radius: 10px;
+}
 
 
 
@@ -68,3 +71,6 @@ border-radius: 20px;
     position: fixed;
 }
 
+#lod{
+  margin-left: 915px;
+}

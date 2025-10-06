@@ -1,8 +1,8 @@
 let cityName = document.getElementById('cityname')
-let btn =  document.getElementById('form')
+let form =  document.getElementById('form')
 
 
-btn.addEventListener('sumbit',(e)=>{
+form.addEventListener('submit',(e)=>{
     e.preventDefault()
     let val = cityName.value
 
